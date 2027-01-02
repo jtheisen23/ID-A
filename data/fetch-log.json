@@ -1,5 +1,11 @@
 [
   {
+    "date": "2027-01-02T14:53:53.979Z",
+    "samCount": 0,
+    "total": 0,
+    "status": "success"
+  },
+  {
     "date": "2027-01-01T16:10:08.974Z",
     "samCount": 0,
     "total": 0,
@@ -169,12 +175,6 @@
   },
   {
     "date": "2026-12-04T16:29:14.724Z",
-    "samCount": 0,
-    "total": 0,
-    "status": "success"
-  },
-  {
-    "date": "2026-12-03T09:30:45.705Z",
     "samCount": 0,
     "total": 0,
     "status": "success"
